@@ -81,6 +81,7 @@ cd ../
 
 #sparce copy
 cp -r sparse/* $RPM_BUILD_ROOT/
+sed -i "s/NEMOVER/%{version}/g" $RPM_BUILD_ROOT/etc/hw-release $RPM_BUILD_ROOT/etc/device.ini
 
 %files -f tmp/sparse.files
 %defattr(-,root,root,-)
